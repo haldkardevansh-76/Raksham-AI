@@ -94,8 +94,8 @@ graph TD
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com/<your-username>/AI_Scan_Detection.git
-cd AI_Scan_Detection
+git clone https://github.com/haldkardevansh-76/Raksham-AI.git
+cd Raksham-AI
 pip install -r requirements.txt
 ```
 
@@ -178,12 +178,9 @@ The visual interface adheres to the **Industrial Dark Mode Cybersecurity Palette
 ---
 
 ## 📄 License
+
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
-#   T h r e e . j s - R a p i e r - p h y s i c s 
- 
- 
 
-## Local preview
+## Local Preview
 
-Run serve.bat (requires Python) or 
-px serve . to preview at http://localhost:8080.
+Run `serve.bat` (requires Python) or `npx serve .` to preview at http://localhost:8080.
